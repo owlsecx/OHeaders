@@ -19,9 +19,7 @@ CSP · HSTS · cookies · CORS · clickjacking · TLS · grade · remediation ·
 
 ---
 
-> ⚠️ **AUTHORISED USE ONLY.** Audit only sites you own or are permitted to
-> assess. The active CORS probes send real requests — use them only against
-> targets you are authorized to test.
+> ⚠️ **AUTHORISED USE ONLY** — Audit only sites you own or are permitted to assess. The active CORS probes send real requests — use them only against targets you are authorized to test. Unauthorised use is illegal.
 
 ## 📌 Overview
 
@@ -65,6 +63,12 @@ catches the day someone regresses it.
 - **Grade** A+…F with subscores, **remediation** for Nginx/Apache/Caddy/IIS/HAProxy
 - Threaded **batch**, JSON **baseline + diff**, offline **raw-header** analysis
 - Export: **TXT · CSV · JSON**, interactive menu TUI + full non-interactive CLI
+
+## ⚙️ Requirements
+
+- **Linux**
+- Prebuilt binary: nothing else needed
+- From source: Python 3.8+, standard library only
 
 ## 📥 Install
 
