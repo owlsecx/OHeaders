@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=OHeaders
+Comment=HTTP security headers auditor
+Exec=OHeaders
+Icon=utilities-terminal
+Terminal=true
+Categories=Security;Network;Utility;
+Keywords=http;headers;csp;hsts;cors;tls;audit;owlsec;
